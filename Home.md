@@ -1,4 +1,4 @@
-Welcome to the P2Pexplorer wiki!
+[p2pexplorer video](<iframe width="480" height="360" src="https://www.kickstarter.com/projects/65109946/p2pexplorer-100-decentralized-peer-to-peer-network/widget/video.html" frameborder="0" scrolling="no"> </iframe>)Welcome to the P2Pexplorer wiki!
 
 P2Pexplorer - 100% Decentralized Peer To Peer Network
 

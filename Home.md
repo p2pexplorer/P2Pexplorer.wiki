@@ -4,7 +4,7 @@ P2Pexplorer - 100% Decentralized Peer To Peer Network
 
 P2Pexplorer fights back-online servers giving you the security to explore the future generation of the Internet.
 
-P2Pexplorer fights back-online servers giving you the freedom you deserve, we are initially seeking £26K ($40K USD) for the 1st stage of development. P2Pexplorer is the future generation of the Internet.
+P2Pexplorer fights back-online servers giving you the freedom you deserve for the 1st stage of development. P2Pexplorer is the future generation of the Internet.
 
 We have complete blueprints to build the worlds first true decentralized peer to peer network. P2PExplorer is a network application that doesn't need online servers to hold the users information. It is a self-organizing overlay network and shared resource usage with no single point of failure.
 
